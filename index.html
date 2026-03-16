@@ -1,85 +1,135 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOEIC® Special Practice - Historical Collection</title>
+    <title>TOEIC® Reading Practice - Historical Special</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; }
-        .container { max-width: 1200px; margin: 0 auto; border: 1px solid #ddd; background: white; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 1100px; margin: 0 auto; background: white; border: 2px solid #2c3e50; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); display: flex; flex-direction: column; overflow: hidden; }
         .header { background: #2c3e50; color: white; padding: 15px 25px; display: flex; justify-content: space-between; align-items: center; }
-        .content { display: flex; flex-wrap: wrap; }
-        .passages { flex: 1.5; padding: 30px; border-right: 1px solid #eee; height: 650px; overflow-y: auto; }
-        .questions { flex: 1; padding: 30px; background: #fafafa; height: 650px; overflow-y: auto; }
-        .passage-h3 { color: #c0392b; border-bottom: 2px solid #c0392b; }
-        .complaint { background: #fffaf0; padding: 15px; border: 1px solid #f3e5ab; font-family: serif; }
-        .q-block { margin-bottom: 20px; padding: 10px; border-radius: 5px; }
-        .submit-btn { width: 100%; padding: 15px; background: #27ae60; color: white; border: none; font-size: 1.1em; cursor: pointer; font-weight: bold; }
-        #result { margin-top: 20px; padding: 15px; display: none; border-radius: 5px; font-weight: bold; }
+        .content { display: flex; border-top: 1px solid #ddd; height: 750px; }
+        .passages { flex: 1.5; padding: 30px; border-right: 1px solid #eee; overflow-y: auto; }
+        .questions { flex: 1; padding: 30px; background: #fafafa; overflow-y: auto; }
+        .passage-h3 { color: #c0392b; border-bottom: 2px solid #c0392b; padding-bottom: 8px; margin-top: 0; }
+        .complaint-box { background: #fffaf0; padding: 20px; border: 1px solid #f3e5ab; border-radius: 5px; font-family: 'Times New Roman', serif; line-height: 1.6; }
+        .q-block { margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #eee; }
+        .q-text { font-weight: bold; margin-bottom: 12px; display: block; color: #2c3e50; }
+        .option { margin: 8px 0; display: flex; align-items: center; cursor: pointer; }
+        .option input { margin-right: 12px; }
+        .submit-btn { width: 100%; padding: 18px; background: #27ae60; color: white; border: none; font-size: 1.2em; cursor: pointer; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .submit-btn:hover { background: #219150; }
+        #result { margin-top: 20px; padding: 20px; display: none; border-radius: 5px; line-height: 1.5; }
         .correct { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
         .wrong { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        hr { border: 0; border-top: 1px dashed #ccc; margin: 30px 0; }
     </style>
 </head>
 <body>
+
 <div class="container">
     <div class="header">
-        <span style="font-size: 1.2em; font-weight: bold;">TOEIC® Simulation - Reading Part 7</span>
-        <span>Time Remaining: 00:15:00</span>
+        <span style="font-size: 1.3em; font-weight: bold;">TOEIC® Reading Practice System</span>
+        <span>Time Remaining: 00:14:59</span>
     </div>
+    
     <div class="content">
         <div class="passages">
             <h3 class="passage-h3">Passage 1: Product Advertisement</h3>
-            <p><strong>The "Regal-Cutter 1792"</strong><br><em>Produced by Schmidt Instrument & Co.</em></p>
-            <p>The Regal-Cutter 1792 set an unmatched safety record in public administration. Designed in consultation with mechanical experts, it features the iconic 45-degree angled blade suggested by royalty to ensure a swifter customer experience.</p>
+            <div style="line-height: 1.7;">
+                <p><strong>The "Regal-Cutter 1792" – Historical Series</strong><br><em>Produced by Schmidt Instrument & Co.</em></p>
+                <p>The Regal-Cutter 1792 is a masterpiece of 18th-century engineering, now available for specialized historical collectors. Originally designed in <strong>consultation</strong> with top mechanical experts of the French court, this apparatus set an <strong>unmatched</strong> safety record in the field of public administration.</p>
+                <p>With over 16,500 "confirmed sessions" and a 100% success rate, its <strong>reliability</strong> remains the industry standard. Each unit features the iconic 45-degree angled blade—a design modification suggested by royalty to ensure a swifter, more efficient "customer experience."</p>
+                <p style="font-size: 0.9em; color: #666; font-style: italic;">*Note: For display and educational purposes only. Schmidt Instrument & Co. is not liable for any misuse of the equipment.</p>
+            </div>
+
             <hr>
+
             <h3 class="passage-h3">Passage 2: Letter of Complaint</h3>
-            <div class="complaint">
-                <p><strong>To:</strong> Mr. Tobias Schmidt | <strong>From:</strong> Louis Capet</p>
-                <p>Dear Mr. Schmidt, I am writing to express my dissatisfaction. The vertical tracks are poorly lubricated. My "session" is on Jan 21, and since I cannot use the warranty after that date, I need a technician dispatched immediately.</p>
+            <div class="complaint-box">
+                <p><strong>To:</strong> Mr. Tobias Schmidt, Schmidt Instrument & Co.<br>
+                <strong>From:</strong> Louis Capet<br>
+                <strong>Date:</strong> January 15, 1793<br>
+                <strong>Subject:</strong> Technical Issues with the "Regal-Cutter 1792"</p>
+                <p>Dear Mr. Schmidt,</p>
+                <p>I am writing to express my extreme <strong>dissatisfaction</strong> with the specific unit delivered to the Place de la Révolution this morning. Despite your advertisement claiming "unmatched reliability," I have observed several significant flaws during my final inspection.</p>
+                <p>Firstly, the vertical tracks appear to be poorly lubricated, which may cause a delay in the blade’s descent. Secondly, while I appreciate that you incorporated my suggestion for the 45-degree angled blade, the steel quality seems <strong>inferior</strong> to what we discussed in our initial consultation.</p>
+                <p>I was informed that my "session" is scheduled for January 21, and I am quite concerned that the equipment will not provide the "swifter experience" promised in your brochure. Given that I will not be able to utilize your warranty services after that date, I expect a technician to be dispatched immediately.</p>
+                <p>Sincerely,<br><em>Louis Capet</em></p>
             </div>
         </div>
+
         <div class="questions">
-            <h3>Questions</h3>
-            <form id="quiz">
+            <h3 style="margin-top: 0; color: #2c3e50;">Questions 1-5</h3>
+            <form id="quizForm">
                 <div class="q-block">
-                    <p>1. Main purpose of the ad?</p>
-                    <input type="radio" name="q1" value="B"> (B) Promote a historical collectible
+                    <span class="q-text">1. What is the main purpose of the advertisement?</span>
+                    <label class="option"><input type="radio" name="q1" value="A"> (A) To recruit professional piano makers.</label>
+                    <label class="option"><input type="radio" name="q1" value="B"> (B) To promote a historical collectible for sale.</label>
+                    <label class="option"><input type="radio" name="q1" value="C"> (C) To announce a royal wedding in France.</label>
                 </div>
+
                 <div class="q-block">
-                    <p>2. Unique design feature?</p>
-                    <input type="radio" name="q2" value="C"> (C) Blade modified by royalty
+                    <span class="q-text">2. What is unique about the product's design?</span>
+                    <label class="option"><input type="radio" name="q2" value="A"> (A) It was manufactured in the 21st century.</label>
+                    <label class="option"><input type="radio" name="q2" value="B"> (B) It includes a musical component.</label>
+                    <label class="option"><input type="radio" name="q2" value="C"> (C) Its blade angle was modified by a royal.</label>
                 </div>
+
                 <div class="q-block">
-                    <p>3. "Unmatched" means?</p>
-                    <input type="radio" name="q3" value="B"> (B) Peerless
+                    <span class="q-text">3. The word "unmatched" is closest in meaning to:</span>
+                    <label class="option"><input type="radio" name="q3" value="A"> (A) broken</label>
+                    <label class="option"><input type="radio" name="q3" value="B"> (B) peerless</label>
+                    <label class="option"><input type="radio" name="q3" value="C"> (C) forgotten</label>
                 </div>
+
                 <div class="q-block">
-                    <p>4. Louis Capet's complaint?</p>
-                    <input type="radio" name="q4" value="C"> (C) Mechanical performance
+                    <span class="q-text">4. What is Louis Capet's primary complaint?</span>
+                    <label class="option"><input type="radio" name="q4" value="A"> (A) The price was too high.</label>
+                    <label class="option"><input type="radio" name="q4" value="B"> (B) The delivery was delayed.</label>
+                    <label class="option"><input type="radio" name="q4" value="C"> (C) The mechanical performance is questionable.</label>
                 </div>
+
                 <div class="q-block">
-                    <p>5. What is implied about the author?</p>
-                    <input type="radio" name="q5" value="B"> (B) Limited time to use the product
+                    <span class="q-text">5. What is implied about Louis Capet’s situation?</span>
+                    <label class="option"><input type="radio" name="q5" value="A"> (A) He is an employee of Mr. Schmidt.</label>
+                    <label class="option"><input type="radio" name="q5" value="B"> (B) He has limited time to use the product.</label>
+                    <label class="option"><input type="radio" name="q5" value="C"> (C) He is ordering more units for his friends.</label>
                 </div>
             </form>
-            <button class="submit-btn" onclick="check()">SUBMIT ANSWERS</button>
+
+            <button type="button" class="submit-btn" onclick="checkAnswers()">SUBMIT ANSWERS</button>
             <div id="result"></div>
         </div>
     </div>
 </div>
+
 <script>
-    function check() {
-        const ans = {q1:'B', q2:'C', q3:'B', q4:'C', q5:'B'};
+    function checkAnswers() {
+        const answers = { q1: 'B', q2: 'C', q3: 'B', q4: 'C', q5: 'B' };
         let score = 0;
-        for (let q in ans) {
-            let res = document.querySelector(`input[name="${q}"]:checked`);
-            if (res && res.value === ans[q]) score++;
+        let total = 5;
+
+        for (let q in answers) {
+            const selected = document.querySelector(`input[name="${q}"]:checked`);
+            if (selected && selected.value === answers[q]) {
+                score++;
+            }
         }
-        const r = document.getElementById('result');
-        r.style.display = 'block';
-        r.className = score === 5 ? 'correct' : 'wrong';
-        r.innerHTML = score === 5 ? "Perfect! 路易十六很欣慰。" : `Score: ${score}/5. 再檢查一下隱喻題！`;
+
+        const resultArea = document.getElementById('result');
+        resultArea.style.display = 'block';
+        
+        if (score === total) {
+            resultArea.className = 'correct';
+            resultArea.innerHTML = '<strong>Excellent! (5/5)</strong><br>路易十六在天之靈感到欣慰。你完全看穿了這個地獄級的產品陷阱，準備好拿多益 850 分了嗎？';
+        } else {
+            resultArea.className = 'wrong';
+            resultArea.innerHTML = `<strong>Score: ${score}/${total}</strong><br>還差一點！特別檢查一下第 5 題的「隱喻」，路易十六為什麼說他以後沒機會用保固了？`;
+        }
+        resultArea.scrollIntoView({ behavior: 'smooth' });
     }
 </script>
+
 </body>
 </html>
